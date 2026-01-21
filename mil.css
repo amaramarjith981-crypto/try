@@ -1,0 +1,38 @@
+.mainbox{
+    font: bold;
+    font-style: initial;
+    font-family: sans-serif;
+}.headbox{
+    max-width: 420px;
+    margin:auto;
+    padding-bottom: 80px;
+    padding: 12px;
+    background-color:gainsboro;
+    color: #221f1f;
+}
+.content{
+    margin: 37px;
+    width: 200px;
+    padding-left: 492px;
+}
+.box{
+    height: 51px;
+    width: 438px;
+    margin-block: 17px;
+    border-radius: 9px;
+    background: gainsboro;
+    border: thin;
+}
+.box1{
+    height: 51px;
+    width: 438px;
+    margin-block: 17px;
+    border-radius: 9px;
+    background-color: #0866ff;
+    color: #ffff;
+    cursor: pointer;
+    border: none;
+}
+.box1:hover{
+    background-color: #2877f6;
+}
